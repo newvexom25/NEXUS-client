@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "NEXUS CLIENT - Cosmic Resources",
+    "description": "Minimalist cosmic panorama: denser, finer distant stars on a deep black background.",
+    "uuid": "544aaf63-5c26-4ae5-88ab-21daa61753a8",
+    "version": [0, 2, 1],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [{
+    "description": "NEXUS CLIENT cosmic resource module",
+    "type": "resources",
+    "uuid": "c25c0ab6-79df-4f46-94f7-a9a235e99234",
+    "version": [0, 2, 1]
+  }],
+  "metadata": {"authors": ["NEXUS CLIENT"], "product_type": "addon"}
+}
