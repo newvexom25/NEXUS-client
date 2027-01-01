@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "NEXUS CLIENT - Behavior",
+    "description": "Modular mobile utility client foundation for Minecraft Bedrock.",
+    "uuid": "7480619f-97b4-45d1-8632-5560b40bdcd1",
+    "version": [0, 2, 1],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [{
+    "description": "NEXUS CLIENT script module",
+    "type": "script",
+    "language": "javascript",
+    "uuid": "7c567ebb-5acf-4c9e-a0a9-8c9b480a5516",
+    "version": [0, 2, 1],
+    "entry": "scripts/main.js"
+  }],
+  "dependencies": [
+    {"module_name": "@minecraft/server", "version": "2.10.0"},
+    {"module_name": "@minecraft/server-ui", "version": "2.2.0"}
+  ],
+  "metadata": {"authors": ["NEXUS CLIENT"], "product_type": "addon"}
+}
