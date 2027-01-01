@@ -1,0 +1,24 @@
+name: Build NEXUS CLIENT
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "NEXUS_BP/**"
+      - "NEXUS_RP/**"
+      - "tools/**"
+      - ".github/workflows/build.yml"
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python tools/build_addon.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NEXUS-CLIENT-0.2.1
+          path: dist/*
